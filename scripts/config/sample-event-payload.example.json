@@ -1,0 +1,8 @@
+{
+  "eventType": "call.started",
+  "correlationId": "corr_1234567890",
+  "sessionId": "sess_abcdef123456",
+  "to": "+441234567890",
+  "from": "+441112223334",
+  "timestampUtc": "2026-02-06T10:00:00Z"
+}

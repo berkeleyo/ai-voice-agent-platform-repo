@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "voiceFlow": {
+    "language": "en-GB",
+    "maxRetriesPerQuestion": 1,
+    "confirmation": {
+      "enabled": true,
+      "strategy": "repeat_back_short"
+    },
+    "questions": [
+      {
+        "id": "q1_name",
+        "type": "text",
+        "prompt": "Can I take your full name?",
+        "validation": {
+          "minLength": 2
+        }
+      },
+      {
+        "id": "q2_contact",
+        "type": "phone",
+        "prompt": "What is the best number to reach you on?",
+        "validation": {
+          "e164Required": true
+        }
+      },
+      {
+        "id": "q3_preference",
+        "type": "choice",
+        "prompt": "What is your preferred time window for a follow-up?",
+        "choices": [
+          "Morning",
+          "Afternoon",
+          "Evening"
+        ]
+      }
+    ]
+  },
+  "placeholders": {
+    "baseUrl": "https://example.com",
+    "telephonyProvider": "provider-name",
+    "dataStore": "cosmos|dynamodb|postgres",
+    "email": {
+      "enabled": true,
+      "to": "operator@example.com",
+      "from": "no-reply@example.com"
+    }
+  }
+}
